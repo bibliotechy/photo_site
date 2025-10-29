@@ -1,0 +1,28 @@
+{% extends "base.html.jinja" %}
+{% block title %} {{ album.title}} {% endblock %}
+{% block head %}
+    {{ super() }}
+    <script src="https://unpkg.com/packery@3/dist/packery.pkgd.min.js"></script>
+    <script src="/static/main.js"></script>
+{% endblock %}
+
+{% block content %}
+   <ul class="grid">
+    <div class="grid-sizer"></div>
+    <div class="gutter-sizer"></div>
+    {% for photo in album.photos %}
+        <li class="grid-item">
+            <div class="project">
+                <div>
+                    <img src="/img/peru/Project_20250623_0001.avif" alt="{{ photo.description }}">
+                </div>
+                <div class="hidden metadata">
+                    <h2>{{ photo.title }}</h2>
+                    <p>{{ photo.description }}</p>
+                    <p>{{ photo.date }}</p>
+                </div>
+            </div>
+        </li>
+    {% endfor %}
+   </ul>
+{% endblock %}

@@ -1,0 +1,86 @@
+@font-face {
+    font-family: "osr";
+    src: url("osr.ttf");
+}
+
+body{
+    margin: 0;
+    font-family: "osr";
+    height: 100%;
+    background: linear-gradient(to bottom, #000 10%, #333 100%);
+    overflow-y: auto;
+}
+header {
+    color: whitesmoke;
+    text-align: center;
+    border-bottom: 3px solid #888;
+    box-shadow: 0 4px 8px 0 rgba(255, 255, 255, 0.4), 0 6px 20px 0 rgba(125, 124, 125, 0.2);
+}
+
+header h1 {
+    font-size: 4.5em;
+    margin: 0.2em;
+}
+
+ul {
+    list-style-type: none;
+
+    overflow: hidden;
+}
+
+ul li {
+   display: inline-block;
+    margin: 0;
+    font-size: 2em;
+}
+
+ul li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+.project {
+    color: whitesmoke;
+    text-align: center;
+    display: grid; 
+    grid-template-columns: 1fr auto; 
+    gap: 1%;
+}
+
+main ul {
+    /* display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(30vw, 1fr));
+    gap: 1em;
+    padding: 1em; */
+}
+
+.grid-sizer,
+.grid-item { width: 10%;
+    p {
+        display: none;   
+    } 
+}
+.gutter-sizer { width: 1%; }
+.grid-item-l { width: 30%; 
+    .project {
+        grid-template-columns: 1fr 1fr;
+    }
+    p {
+        display: block;   
+    } 
+}
+
+.hidden { display: none; }
+
+.grid-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.grid-item-l > img { 
+    width: 50%;
+}
